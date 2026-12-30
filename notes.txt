@@ -1,5 +1,4 @@
-New in 2.2.1:
-- Live preview in Settings: see the home screen change the moment you tap a theme, design, clock, background, cards or text size
-- Start-up log in Car Check: shows exactly what happened when the panel started
-- More ways to open Driveline when the car starts, including "Strong start" for panels that shut all apps down
-- "Always come back to Driveline" when the panel's own launcher opens (with Strong start)
+New in 2.3.1:
+- "Start with the car" fix: Driveline switches the panel's own launcher off (one tap, one tap to undo), so the panel can only start Driveline
+- If the panel protects its launcher: root is used when available, otherwise ready-made laptop commands
+- "Get Organic Maps" button: a light, free, offline maps app; Driveline uses it automatically once installed

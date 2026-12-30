@@ -1,0 +1,7 @@
+New in 2.2.0:
+- The Corolla Axio redrawn from a real photo: corner tail lamps, chrome bar, plate on the trunk lid
+- Much faster: the car and road are drawn once; new Light mode for slow panels (on by default on 2 GB panels)
+- Opens Driveline by itself when the car starts or the panel wakes (allow "Display over other apps" once)
+- 13 themes, including Rose Gold, Deep Ocean, Sunset, Mint Ice and Graphite Amber
+- 6 backgrounds: Plain, Glow, Waves, Bars, Aurora, Carbon
+- New options: card style (Glass, Solid, Outline), text size, white icons

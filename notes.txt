@@ -1,4 +1,9 @@
-New in 2.3.1:
-- "Start with the car" fix: Driveline switches the panel's own launcher off (one tap, one tap to undo), so the panel can only start Driveline
-- If the panel protects its launcher: root is used when available, otherwise ready-made laptop commands
-- "Get Organic Maps" button: a light, free, offline maps app; Driveline uses it automatically once installed
+Driveline 2.4.0
+• Choose your car: 34 Pakistani cars (Toyota, Honda, Suzuki, Kia, Hyundai, Changan, MG) in 16 colours — Settings › Look › Choose your car
+• The car's tail lights light up when your headlights are on (and after sunset, can be switched off)
+• Full song names: two lines, a bit smaller when long, sliding when very long — home, music and drive mode
+• 10 music animations that jump with the bass and beat: Bars, Mirror bars, Peak bars, Wave, Twin wave, Oscilloscope, Ring, Pulse ring, Circle bars, Particles — plus a strength setting
+• Prayer times on the home screen (Karachi method, Hanafi/Shafi'i Asr) — tap for today's times
+• Optional: pause music at prayer times and carry on afterwards (off unless you switch it on)
+• Optional welcome chime when the car starts (4 sounds)
+• Smoother, lighter home screen: the animation slows right down when nothing is playing
